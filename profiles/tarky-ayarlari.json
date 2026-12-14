@@ -1,7 +1,7 @@
 {
   "name": "tarky ayarları",
   "description": "",
-  "updated_at": "2026-12-14T04:41:43.005372500+00:00",
+  "updated_at": "2026-12-14T09:09:49.131195600+00:00",
   "schema_version": 2,
   "mouse": {
     "speed": 10,
@@ -108,7 +108,7 @@
   },
   "power": {
     "active_scheme_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
-    "active_scheme_name": "Y�ksek performans",
+    "active_scheme_name": "Yüksek performans",
     "game_mode_enabled": true
   },
   "gaming_latency": {
