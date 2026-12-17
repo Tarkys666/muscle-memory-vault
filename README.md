@@ -16,7 +16,8 @@ Competitive Windows, NVIDIA, Services & Game CFG settings synced automatically w
 <details open>
 <summary><strong>tarky ayarları</strong></summary>
 
-### Input, Display & Power
+<details>
+<summary>Input, Display &amp; Power</summary>
 
 | Setting | Value |
 |---|---|
@@ -30,7 +31,10 @@ Competitive Windows, NVIDIA, Services & Game CFG settings synced automatically w
 | Power Plan | Yüksek performans |
 | Game Mode | On |
 
-### Latency, Visual & Network
+</details>
+
+<details>
+<summary>Latency, Visual &amp; Network</summary>
 
 | Setting | Value |
 |---|---|
@@ -45,7 +49,10 @@ Competitive Windows, NVIDIA, Services & Game CFG settings synced automatically w
 | NetworkThrottlingIndex | 10 |
 | SystemResponsiveness | 20% |
 
-### NVIDIA (NVAPI DRS)
+</details>
+
+<details>
+<summary>NVIDIA (NVAPI DRS) (20)</summary>
 
 | Setting | Value |
 |---|---|
@@ -70,7 +77,10 @@ Competitive Windows, NVIDIA, Services & Game CFG settings synced automatically w
 | Antialiasing - Transparency SS | 0 |
 | Antialiasing - Transparency MS | 0 (Default) |
 
-### Windows Services
+</details>
+
+<details>
+<summary>Windows Services (10)</summary>
 
 | Service | Startup Type |
 |---|---|
@@ -85,13 +95,18 @@ Competitive Windows, NVIDIA, Services & Game CFG settings synced automatically w
 | `XboxGipSvc` | Manual |
 | `bthserv` | Manual |
 
-### Game Configs
+</details>
 
-#### Counter-Strike 2
+<details>
+<summary>Game Configs (3)</summary>
+
+<details>
+<summary><strong>Counter-Strike 2</strong></summary>
 
 _Files: `cs2_machine_convars.vcfg`, `cs2_user_convars_0_slot0.vcfg`, `cs2_user_keys_0_slot0.vcfg`, `cs2_user_keys_0_slot1.vcfg`, `cs2_user_keys_0_slot2.vcfg`, `cs2_user_keys_0_slot3.vcfg`, `cs2_video.txt`, `trustedlaunch.cfg`_
 
-**Sensitivity & Mouse**
+<details>
+<summary>Sensitivity &amp; Mouse</summary>
 
 | Setting | Value |
 |---|---|
@@ -100,7 +115,10 @@ _Files: `cs2_machine_convars.vcfg`, `cs2_user_convars_0_slot0.vcfg`, `cs2_user_k
 | Sensitivity | `0.62` |
 | Zoom / ADS Sensitivity | `1` |
 
-**Crosshair & Viewmodel**
+</details>
+
+<details>
+<summary>Crosshair &amp; Viewmodel</summary>
 
 | Setting | Value |
 |---|---|
@@ -111,7 +129,10 @@ _Files: `cs2_machine_convars.vcfg`, `cs2_user_convars_0_slot0.vcfg`, `cs2_user_k
 | Thickness | `1` |
 | Viewmodel FOV | `68` |
 
-**Graphics & Video**
+</details>
+
+<details>
+<summary>Graphics &amp; Video</summary>
 
 | Setting | Value |
 |---|---|
@@ -124,7 +145,10 @@ _Files: `cs2_machine_convars.vcfg`, `cs2_user_convars_0_slot0.vcfg`, `cs2_user_k
 | Anti-Aliasing | `4x MSAA` |
 | NVIDIA Reflex | `Enabled` |
 
-**Keyboard & Binds**
+</details>
+
+<details>
+<summary>Keyboard &amp; Binds</summary>
 
 | Action | Key |
 |---|---|
@@ -133,11 +157,17 @@ _Files: `cs2_machine_convars.vcfg`, `cs2_user_convars_0_slot0.vcfg`, `cs2_user_k
 | Push-to-Talk | `K` |
 | Walk / Sprint | `SHIFT` |
 
-#### Rust
+</details>
+
+</details>
+
+<details>
+<summary><strong>Rust</strong></summary>
 
 _Files: `client.cfg`, `keys.cfg`_
 
-**Sensitivity & Mouse**
+<details>
+<summary>Sensitivity &amp; Mouse</summary>
 
 | Setting | Value |
 |---|---|
@@ -145,13 +175,19 @@ _Files: `client.cfg`, `keys.cfg`_
 | Zoom / ADS Sensitivity | `1` |
 | Sensitivity | `0.5` |
 
-**Graphics & Video**
+</details>
+
+<details>
+<summary>Graphics &amp; Video</summary>
 
 | Setting | Value |
 |---|---|
 | FPS Limit | `144 FPS` |
 
-**Keyboard & Binds**
+</details>
+
+<details>
+<summary>Keyboard &amp; Binds</summary>
 
 | Action | Key |
 |---|---|
@@ -161,18 +197,27 @@ _Files: `client.cfg`, `keys.cfg`_
 | Use / Interact | `PAD_USE` |
 | Walk / Sprint | `PAD_SPRINT` |
 
-#### Escape from Tarkov
+</details>
+
+</details>
+
+<details>
+<summary><strong>Escape from Tarkov</strong></summary>
 
 _Files: `Control.ini`, `Game.ini`, `Graphics.ini`, `PostFx.ini`, `Sound.ini`_
 
-**Sensitivity & Mouse**
+<details>
+<summary>Sensitivity &amp; Mouse</summary>
 
 | Setting | Value |
 |---|---|
 | Sensitivity | `5` |
 | Zoom / ADS Sensitivity | `0.5` |
 
-**Graphics & Video**
+</details>
+
+<details>
+<summary>Graphics &amp; Video</summary>
 
 | Setting | Value |
 |---|---|
@@ -181,13 +226,20 @@ _Files: `Control.ini`, `Game.ini`, `Graphics.ini`, `PostFx.ini`, `Sound.ini`_
 | Textures | `Low` |
 | VSync | `Off` |
 
+</details>
+
+</details>
+
+
+</details>
 
 </details>
 
 <details>
 <summary><strong>test</strong></summary>
 
-### Input, Display & Power
+<details>
+<summary>Input, Display &amp; Power</summary>
 
 | Setting | Value |
 |---|---|
@@ -202,7 +254,10 @@ _Files: `Control.ini`, `Game.ini`, `Graphics.ini`, `PostFx.ini`, `Sound.ini`_
 | Power Plan | Yüksek performans |
 | Game Mode | On |
 
-### Latency, Visual & Network
+</details>
+
+<details>
+<summary>Latency, Visual &amp; Network</summary>
 
 | Setting | Value |
 |---|---|
@@ -217,7 +272,10 @@ _Files: `Control.ini`, `Game.ini`, `Graphics.ini`, `PostFx.ini`, `Sound.ini`_
 | NetworkThrottlingIndex | 10 |
 | SystemResponsiveness | 20% |
 
-### NVIDIA (NVAPI DRS)
+</details>
+
+<details>
+<summary>NVIDIA (NVAPI DRS) (20)</summary>
 
 | Setting | Value |
 |---|---|
@@ -242,7 +300,10 @@ _Files: `Control.ini`, `Game.ini`, `Graphics.ini`, `PostFx.ini`, `Sound.ini`_
 | Antialiasing - Transparency SS | 0 |
 | Antialiasing - Transparency MS | 0 (Default) |
 
-### Windows Services
+</details>
+
+<details>
+<summary>Windows Services (10)</summary>
 
 | Service | Startup Type |
 |---|---|
@@ -257,13 +318,18 @@ _Files: `Control.ini`, `Game.ini`, `Graphics.ini`, `PostFx.ini`, `Sound.ini`_
 | `XboxGipSvc` | Manual |
 | `bthserv` | Manual |
 
-### Game Configs
+</details>
 
-#### Counter-Strike 2
+<details>
+<summary>Game Configs (3)</summary>
+
+<details>
+<summary><strong>Counter-Strike 2</strong></summary>
 
 _Files: `cs2_machine_convars.vcfg`, `cs2_user_convars_0_slot0.vcfg`, `cs2_user_keys_0_slot0.vcfg`, `cs2_user_keys_0_slot1.vcfg`, `cs2_user_keys_0_slot2.vcfg`, `cs2_user_keys_0_slot3.vcfg`, `cs2_video.txt`, `trustedlaunch.cfg`_
 
-**Sensitivity & Mouse**
+<details>
+<summary>Sensitivity &amp; Mouse</summary>
 
 | Setting | Value |
 |---|---|
@@ -272,7 +338,10 @@ _Files: `cs2_machine_convars.vcfg`, `cs2_user_convars_0_slot0.vcfg`, `cs2_user_k
 | Sensitivity | `0.62` |
 | Zoom / ADS Sensitivity | `1` |
 
-**Crosshair & Viewmodel**
+</details>
+
+<details>
+<summary>Crosshair &amp; Viewmodel</summary>
 
 | Setting | Value |
 |---|---|
@@ -283,7 +352,10 @@ _Files: `cs2_machine_convars.vcfg`, `cs2_user_convars_0_slot0.vcfg`, `cs2_user_k
 | Thickness | `1` |
 | Viewmodel FOV | `68` |
 
-**Graphics & Video**
+</details>
+
+<details>
+<summary>Graphics &amp; Video</summary>
 
 | Setting | Value |
 |---|---|
@@ -296,7 +368,10 @@ _Files: `cs2_machine_convars.vcfg`, `cs2_user_convars_0_slot0.vcfg`, `cs2_user_k
 | Anti-Aliasing | `4x MSAA` |
 | NVIDIA Reflex | `Enabled` |
 
-**Keyboard & Binds**
+</details>
+
+<details>
+<summary>Keyboard &amp; Binds</summary>
 
 | Action | Key |
 |---|---|
@@ -305,11 +380,17 @@ _Files: `cs2_machine_convars.vcfg`, `cs2_user_convars_0_slot0.vcfg`, `cs2_user_k
 | Push-to-Talk | `K` |
 | Walk / Sprint | `SHIFT` |
 
-#### Rust
+</details>
+
+</details>
+
+<details>
+<summary><strong>Rust</strong></summary>
 
 _Files: `client.cfg`, `keys.cfg`_
 
-**Sensitivity & Mouse**
+<details>
+<summary>Sensitivity &amp; Mouse</summary>
 
 | Setting | Value |
 |---|---|
@@ -317,13 +398,19 @@ _Files: `client.cfg`, `keys.cfg`_
 | Zoom / ADS Sensitivity | `1` |
 | Sensitivity | `0.5` |
 
-**Graphics & Video**
+</details>
+
+<details>
+<summary>Graphics &amp; Video</summary>
 
 | Setting | Value |
 |---|---|
 | FPS Limit | `144 FPS` |
 
-**Keyboard & Binds**
+</details>
+
+<details>
+<summary>Keyboard &amp; Binds</summary>
 
 | Action | Key |
 |---|---|
@@ -333,18 +420,27 @@ _Files: `client.cfg`, `keys.cfg`_
 | Use / Interact | `PAD_USE` |
 | Walk / Sprint | `PAD_SPRINT` |
 
-#### Escape from Tarkov
+</details>
+
+</details>
+
+<details>
+<summary><strong>Escape from Tarkov</strong></summary>
 
 _Files: `Control.ini`, `Game.ini`, `Graphics.ini`, `PostFx.ini`, `Sound.ini`_
 
-**Sensitivity & Mouse**
+<details>
+<summary>Sensitivity &amp; Mouse</summary>
 
 | Setting | Value |
 |---|---|
 | Sensitivity | `5` |
 | Zoom / ADS Sensitivity | `0.5` |
 
-**Graphics & Video**
+</details>
+
+<details>
+<summary>Graphics &amp; Video</summary>
 
 | Setting | Value |
 |---|---|
@@ -353,13 +449,20 @@ _Files: `Control.ini`, `Game.ini`, `Graphics.ini`, `PostFx.ini`, `Sound.ini`_
 | Textures | `Low` |
 | VSync | `Off` |
 
+</details>
+
+</details>
+
+
+</details>
 
 </details>
 
 <details>
 <summary><strong>test1</strong></summary>
 
-### Input, Display & Power
+<details>
+<summary>Input, Display &amp; Power</summary>
 
 | Setting | Value |
 |---|---|
@@ -374,7 +477,10 @@ _Files: `Control.ini`, `Game.ini`, `Graphics.ini`, `PostFx.ini`, `Sound.ini`_
 | Power Plan | Yüksek performans |
 | Game Mode | On |
 
-### Latency, Visual & Network
+</details>
+
+<details>
+<summary>Latency, Visual &amp; Network</summary>
 
 | Setting | Value |
 |---|---|
@@ -389,7 +495,10 @@ _Files: `Control.ini`, `Game.ini`, `Graphics.ini`, `PostFx.ini`, `Sound.ini`_
 | NetworkThrottlingIndex | 10 |
 | SystemResponsiveness | 20% |
 
-### NVIDIA (NVAPI DRS)
+</details>
+
+<details>
+<summary>NVIDIA (NVAPI DRS) (20)</summary>
 
 | Setting | Value |
 |---|---|
@@ -414,7 +523,10 @@ _Files: `Control.ini`, `Game.ini`, `Graphics.ini`, `PostFx.ini`, `Sound.ini`_
 | Antialiasing - Transparency SS | 0 |
 | Antialiasing - Transparency MS | 0 (Default) |
 
-### Windows Services
+</details>
+
+<details>
+<summary>Windows Services (10)</summary>
 
 | Service | Startup Type |
 |---|---|
@@ -429,13 +541,18 @@ _Files: `Control.ini`, `Game.ini`, `Graphics.ini`, `PostFx.ini`, `Sound.ini`_
 | `XboxGipSvc` | Manual |
 | `bthserv` | Manual |
 
-### Game Configs
+</details>
 
-#### Counter-Strike 2
+<details>
+<summary>Game Configs (3)</summary>
+
+<details>
+<summary><strong>Counter-Strike 2</strong></summary>
 
 _Files: `cs2_machine_convars.vcfg`, `cs2_user_convars_0_slot0.vcfg`, `cs2_user_keys_0_slot0.vcfg`, `cs2_user_keys_0_slot1.vcfg`, `cs2_user_keys_0_slot2.vcfg`, `cs2_user_keys_0_slot3.vcfg`, `cs2_video.txt`, `trustedlaunch.cfg`_
 
-**Sensitivity & Mouse**
+<details>
+<summary>Sensitivity &amp; Mouse</summary>
 
 | Setting | Value |
 |---|---|
@@ -444,7 +561,10 @@ _Files: `cs2_machine_convars.vcfg`, `cs2_user_convars_0_slot0.vcfg`, `cs2_user_k
 | Sensitivity | `0.62` |
 | Zoom / ADS Sensitivity | `1` |
 
-**Crosshair & Viewmodel**
+</details>
+
+<details>
+<summary>Crosshair &amp; Viewmodel</summary>
 
 | Setting | Value |
 |---|---|
@@ -455,7 +575,10 @@ _Files: `cs2_machine_convars.vcfg`, `cs2_user_convars_0_slot0.vcfg`, `cs2_user_k
 | Thickness | `1` |
 | Viewmodel FOV | `68` |
 
-**Graphics & Video**
+</details>
+
+<details>
+<summary>Graphics &amp; Video</summary>
 
 | Setting | Value |
 |---|---|
@@ -468,7 +591,10 @@ _Files: `cs2_machine_convars.vcfg`, `cs2_user_convars_0_slot0.vcfg`, `cs2_user_k
 | Anti-Aliasing | `4x MSAA` |
 | NVIDIA Reflex | `Enabled` |
 
-**Keyboard & Binds**
+</details>
+
+<details>
+<summary>Keyboard &amp; Binds</summary>
 
 | Action | Key |
 |---|---|
@@ -477,11 +603,17 @@ _Files: `cs2_machine_convars.vcfg`, `cs2_user_convars_0_slot0.vcfg`, `cs2_user_k
 | Push-to-Talk | `K` |
 | Walk / Sprint | `SHIFT` |
 
-#### Rust
+</details>
+
+</details>
+
+<details>
+<summary><strong>Rust</strong></summary>
 
 _Files: `client.cfg`, `keys.cfg`_
 
-**Sensitivity & Mouse**
+<details>
+<summary>Sensitivity &amp; Mouse</summary>
 
 | Setting | Value |
 |---|---|
@@ -489,13 +621,19 @@ _Files: `client.cfg`, `keys.cfg`_
 | Zoom / ADS Sensitivity | `1` |
 | Sensitivity | `0.5` |
 
-**Graphics & Video**
+</details>
+
+<details>
+<summary>Graphics &amp; Video</summary>
 
 | Setting | Value |
 |---|---|
 | FPS Limit | `144 FPS` |
 
-**Keyboard & Binds**
+</details>
+
+<details>
+<summary>Keyboard &amp; Binds</summary>
 
 | Action | Key |
 |---|---|
@@ -505,18 +643,27 @@ _Files: `client.cfg`, `keys.cfg`_
 | Use / Interact | `PAD_USE` |
 | Walk / Sprint | `PAD_SPRINT` |
 
-#### Escape from Tarkov
+</details>
+
+</details>
+
+<details>
+<summary><strong>Escape from Tarkov</strong></summary>
 
 _Files: `Control.ini`, `Game.ini`, `Graphics.ini`, `PostFx.ini`, `Sound.ini`_
 
-**Sensitivity & Mouse**
+<details>
+<summary>Sensitivity &amp; Mouse</summary>
 
 | Setting | Value |
 |---|---|
 | Sensitivity | `5` |
 | Zoom / ADS Sensitivity | `0.5` |
 
-**Graphics & Video**
+</details>
+
+<details>
+<summary>Graphics &amp; Video</summary>
 
 | Setting | Value |
 |---|---|
@@ -525,6 +672,12 @@ _Files: `Control.ini`, `Game.ini`, `Graphics.ini`, `PostFx.ini`, `Sound.ini`_
 | Textures | `Low` |
 | VSync | `Off` |
 
+</details>
+
+</details>
+
+
+</details>
 
 </details>
 
