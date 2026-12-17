@@ -1,5 +1,5 @@
 <!-- muscle-memory:auto-readme -->
-<p align="left"><img src="https://raw.githubusercontent.com/Tarkys666/muscle-memory/main/assets/logo.png" width="48" alt="Muscle Memory" /></p>
+<p align="left"><img src="https://raw.githubusercontent.com/Tarkys666/muscle-memory/main/assets/logo-vault.png" width="48" alt="Muscle Memory Vault" /></p>
 
 # Muscle Memory Vault — @Tarkys666
 
@@ -87,9 +87,100 @@ Competitive Windows, NVIDIA, Services & Game CFG settings synced automatically w
 
 ### Game Configs
 
-- **Counter-Strike 2** — `cs2_machine_convars.vcfg`, `cs2_user_convars_0_slot0.vcfg`, `cs2_user_keys_0_slot0.vcfg`, `cs2_user_keys_0_slot1.vcfg`, `cs2_user_keys_0_slot2.vcfg`, `cs2_user_keys_0_slot3.vcfg`, `cs2_video.txt`, `trustedlaunch.cfg`
-- **Rust** — `client.cfg`, `keys.cfg`
-- **Escape from Tarkov** — `Control.ini`, `Game.ini`, `Graphics.ini`, `PostFx.ini`, `Sound.ini`
+#### Counter-Strike 2
+
+_Files: `cs2_machine_convars.vcfg`, `cs2_user_convars_0_slot0.vcfg`, `cs2_user_keys_0_slot0.vcfg`, `cs2_user_keys_0_slot1.vcfg`, `cs2_user_keys_0_slot2.vcfg`, `cs2_user_keys_0_slot3.vcfg`, `cs2_video.txt`, `trustedlaunch.cfg`_
+
+**Sensitivity & Mouse**
+
+| Setting | Value |
+|---|---|
+| m_pitch | `0.022` |
+| m_yaw | `0.022` |
+| Sensitivity | `0.62` |
+| Zoom / ADS Sensitivity | `1` |
+
+**Crosshair & Viewmodel**
+
+| Setting | Value |
+|---|---|
+| Outline | `Off` |
+| Center Dot | `Off` |
+| Size | `1.5` |
+| Style | `4` |
+| Thickness | `1` |
+| Viewmodel FOV | `68` |
+
+**Graphics & Video**
+
+| Setting | Value |
+|---|---|
+| Resolution | `1440×1080` |
+| FPS Limit | `Unlimited` |
+| Refresh Rate | `0 Hz` |
+| Display Mode | `Windowed` |
+| VSync | `Off` |
+| Shaders | `Medium` |
+| Anti-Aliasing | `4x MSAA` |
+| NVIDIA Reflex | `Enabled` |
+
+**Keyboard & Binds**
+
+| Action | Key |
+|---|---|
+| Noclip (Practice) | `J` |
+| Drop Weapon | `G` |
+| Push-to-Talk | `K` |
+| Walk / Sprint | `SHIFT` |
+
+#### Rust
+
+_Files: `client.cfg`, `keys.cfg`_
+
+**Sensitivity & Mouse**
+
+| Setting | Value |
+|---|---|
+| FOV | `90` |
+| Zoom / ADS Sensitivity | `1` |
+| Sensitivity | `0.5` |
+
+**Graphics & Video**
+
+| Setting | Value |
+|---|---|
+| FPS Limit | `144 FPS` |
+
+**Keyboard & Binds**
+
+| Action | Key |
+|---|---|
+| Jump | `SPACE, PAD_JUMP` |
+| Reload | `R, PAD_RELOAD` |
+| Crouch | `LEFTCTRL, PAD_DUCK` |
+| Use / Interact | `PAD_USE` |
+| Walk / Sprint | `PAD_SPRINT` |
+
+#### Escape from Tarkov
+
+_Files: `Control.ini`, `Game.ini`, `Graphics.ini`, `PostFx.ini`, `Sound.ini`_
+
+**Sensitivity & Mouse**
+
+| Setting | Value |
+|---|---|
+| Sensitivity | `5` |
+| Zoom / ADS Sensitivity | `0.5` |
+
+**Graphics & Video**
+
+| Setting | Value |
+|---|---|
+| Resolution | `1440×1080` |
+| Display Mode | `Fullscreen` |
+| Textures | `Low` |
+| VSync | `Off` |
+
 
 </details>
 
@@ -168,9 +259,100 @@ Competitive Windows, NVIDIA, Services & Game CFG settings synced automatically w
 
 ### Game Configs
 
-- **Counter-Strike 2** — `cs2_machine_convars.vcfg`, `cs2_user_convars_0_slot0.vcfg`, `cs2_user_keys_0_slot0.vcfg`, `cs2_user_keys_0_slot1.vcfg`, `cs2_user_keys_0_slot2.vcfg`, `cs2_user_keys_0_slot3.vcfg`, `cs2_video.txt`, `trustedlaunch.cfg`
-- **Rust** — `client.cfg`, `keys.cfg`
-- **Escape from Tarkov** — `Control.ini`, `Game.ini`, `Graphics.ini`, `PostFx.ini`, `Sound.ini`
+#### Counter-Strike 2
+
+_Files: `cs2_machine_convars.vcfg`, `cs2_user_convars_0_slot0.vcfg`, `cs2_user_keys_0_slot0.vcfg`, `cs2_user_keys_0_slot1.vcfg`, `cs2_user_keys_0_slot2.vcfg`, `cs2_user_keys_0_slot3.vcfg`, `cs2_video.txt`, `trustedlaunch.cfg`_
+
+**Sensitivity & Mouse**
+
+| Setting | Value |
+|---|---|
+| m_pitch | `0.022` |
+| m_yaw | `0.022` |
+| Sensitivity | `0.62` |
+| Zoom / ADS Sensitivity | `1` |
+
+**Crosshair & Viewmodel**
+
+| Setting | Value |
+|---|---|
+| Outline | `Off` |
+| Center Dot | `Off` |
+| Size | `1.5` |
+| Style | `4` |
+| Thickness | `1` |
+| Viewmodel FOV | `68` |
+
+**Graphics & Video**
+
+| Setting | Value |
+|---|---|
+| Resolution | `1440×1080` |
+| FPS Limit | `Unlimited` |
+| Refresh Rate | `0 Hz` |
+| Display Mode | `Windowed` |
+| VSync | `Off` |
+| Shaders | `Medium` |
+| Anti-Aliasing | `4x MSAA` |
+| NVIDIA Reflex | `Enabled` |
+
+**Keyboard & Binds**
+
+| Action | Key |
+|---|---|
+| Noclip (Practice) | `J` |
+| Drop Weapon | `G` |
+| Push-to-Talk | `K` |
+| Walk / Sprint | `SHIFT` |
+
+#### Rust
+
+_Files: `client.cfg`, `keys.cfg`_
+
+**Sensitivity & Mouse**
+
+| Setting | Value |
+|---|---|
+| FOV | `90` |
+| Zoom / ADS Sensitivity | `1` |
+| Sensitivity | `0.5` |
+
+**Graphics & Video**
+
+| Setting | Value |
+|---|---|
+| FPS Limit | `144 FPS` |
+
+**Keyboard & Binds**
+
+| Action | Key |
+|---|---|
+| Jump | `SPACE, PAD_JUMP` |
+| Reload | `R, PAD_RELOAD` |
+| Crouch | `LEFTCTRL, PAD_DUCK` |
+| Use / Interact | `PAD_USE` |
+| Walk / Sprint | `PAD_SPRINT` |
+
+#### Escape from Tarkov
+
+_Files: `Control.ini`, `Game.ini`, `Graphics.ini`, `PostFx.ini`, `Sound.ini`_
+
+**Sensitivity & Mouse**
+
+| Setting | Value |
+|---|---|
+| Sensitivity | `5` |
+| Zoom / ADS Sensitivity | `0.5` |
+
+**Graphics & Video**
+
+| Setting | Value |
+|---|---|
+| Resolution | `1440×1080` |
+| Display Mode | `Fullscreen` |
+| Textures | `Low` |
+| VSync | `Off` |
+
 
 </details>
 
@@ -249,9 +431,100 @@ Competitive Windows, NVIDIA, Services & Game CFG settings synced automatically w
 
 ### Game Configs
 
-- **Counter-Strike 2** — `cs2_machine_convars.vcfg`, `cs2_user_convars_0_slot0.vcfg`, `cs2_user_keys_0_slot0.vcfg`, `cs2_user_keys_0_slot1.vcfg`, `cs2_user_keys_0_slot2.vcfg`, `cs2_user_keys_0_slot3.vcfg`, `cs2_video.txt`, `trustedlaunch.cfg`
-- **Rust** — `client.cfg`, `keys.cfg`
-- **Escape from Tarkov** — `Control.ini`, `Game.ini`, `Graphics.ini`, `PostFx.ini`, `Sound.ini`
+#### Counter-Strike 2
+
+_Files: `cs2_machine_convars.vcfg`, `cs2_user_convars_0_slot0.vcfg`, `cs2_user_keys_0_slot0.vcfg`, `cs2_user_keys_0_slot1.vcfg`, `cs2_user_keys_0_slot2.vcfg`, `cs2_user_keys_0_slot3.vcfg`, `cs2_video.txt`, `trustedlaunch.cfg`_
+
+**Sensitivity & Mouse**
+
+| Setting | Value |
+|---|---|
+| m_pitch | `0.022` |
+| m_yaw | `0.022` |
+| Sensitivity | `0.62` |
+| Zoom / ADS Sensitivity | `1` |
+
+**Crosshair & Viewmodel**
+
+| Setting | Value |
+|---|---|
+| Outline | `Off` |
+| Center Dot | `Off` |
+| Size | `1.5` |
+| Style | `4` |
+| Thickness | `1` |
+| Viewmodel FOV | `68` |
+
+**Graphics & Video**
+
+| Setting | Value |
+|---|---|
+| Resolution | `1440×1080` |
+| FPS Limit | `Unlimited` |
+| Refresh Rate | `0 Hz` |
+| Display Mode | `Windowed` |
+| VSync | `Off` |
+| Shaders | `Medium` |
+| Anti-Aliasing | `4x MSAA` |
+| NVIDIA Reflex | `Enabled` |
+
+**Keyboard & Binds**
+
+| Action | Key |
+|---|---|
+| Noclip (Practice) | `J` |
+| Drop Weapon | `G` |
+| Push-to-Talk | `K` |
+| Walk / Sprint | `SHIFT` |
+
+#### Rust
+
+_Files: `client.cfg`, `keys.cfg`_
+
+**Sensitivity & Mouse**
+
+| Setting | Value |
+|---|---|
+| FOV | `90` |
+| Zoom / ADS Sensitivity | `1` |
+| Sensitivity | `0.5` |
+
+**Graphics & Video**
+
+| Setting | Value |
+|---|---|
+| FPS Limit | `144 FPS` |
+
+**Keyboard & Binds**
+
+| Action | Key |
+|---|---|
+| Jump | `SPACE, PAD_JUMP` |
+| Reload | `R, PAD_RELOAD` |
+| Crouch | `LEFTCTRL, PAD_DUCK` |
+| Use / Interact | `PAD_USE` |
+| Walk / Sprint | `PAD_SPRINT` |
+
+#### Escape from Tarkov
+
+_Files: `Control.ini`, `Game.ini`, `Graphics.ini`, `PostFx.ini`, `Sound.ini`_
+
+**Sensitivity & Mouse**
+
+| Setting | Value |
+|---|---|
+| Sensitivity | `5` |
+| Zoom / ADS Sensitivity | `0.5` |
+
+**Graphics & Video**
+
+| Setting | Value |
+|---|---|
+| Resolution | `1440×1080` |
+| Display Mode | `Fullscreen` |
+| Textures | `Low` |
+| VSync | `Off` |
+
 
 </details>
 
