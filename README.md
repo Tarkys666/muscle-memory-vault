@@ -3,7 +3,7 @@
 
 # Muscle Memory Vault — @Tarkys666
 
-Competitive Windows, NVIDIA, Services & Game CFG settings synced automatically with **[Muscle Memory](https://github.com/Tarkys666/muscle-memory)**.
+Competitive Windows, NVIDIA, Services & Game CFG settings synced automatically with **[Muscle Memory](https://github.com/Tarkys666/muscle-memory)** `v0.1.9`.
 
 ## Profiles
 
@@ -14,8 +14,10 @@ Competitive Windows, NVIDIA, Services & Game CFG settings synced automatically w
 <details open>
 <summary><strong>Rust profile</strong></summary>
 
+<blockquote>
+
 <details>
-<summary>Input, Display &amp; Power</summary>
+<summary><strong>Input, Display &amp; Power</strong></summary>
 
 | Setting | Value |
 |---|---|
@@ -32,7 +34,7 @@ Competitive Windows, NVIDIA, Services & Game CFG settings synced automatically w
 </details>
 
 <details>
-<summary>Latency, Visual &amp; Network</summary>
+<summary><strong>Latency, Visual &amp; Network</strong></summary>
 
 | Setting | Value |
 |---|---|
@@ -50,7 +52,7 @@ Competitive Windows, NVIDIA, Services & Game CFG settings synced automatically w
 </details>
 
 <details>
-<summary>NVIDIA (NVAPI DRS) (20)</summary>
+<summary><strong>NVIDIA (NVAPI DRS)</strong> <code>20</code></summary>
 
 | Setting | Value |
 |---|---|
@@ -78,7 +80,7 @@ Competitive Windows, NVIDIA, Services & Game CFG settings synced automatically w
 </details>
 
 <details>
-<summary>Windows Services (10)</summary>
+<summary><strong>Windows Services</strong> <code>10</code></summary>
 
 | Service | Startup Type |
 |---|---|
@@ -96,10 +98,14 @@ Competitive Windows, NVIDIA, Services & Game CFG settings synced automatically w
 </details>
 
 <details>
-<summary>Game Configs (3)</summary>
+<summary><strong>Game Configs</strong> <code>3</code></summary>
+
+<blockquote>
 
 <details>
 <summary><strong>Counter-Strike 2</strong></summary>
+
+<blockquote>
 
 _Files: `cs2_machine_convars.vcfg`, `cs2_user_convars_0_slot0.vcfg`, `cs2_user_keys_0_slot0.vcfg`, `cs2_user_keys_0_slot1.vcfg`, `cs2_user_keys_0_slot2.vcfg`, `cs2_user_keys_0_slot3.vcfg`, `cs2_video.txt`, `trustedlaunch.cfg`_
 
@@ -157,10 +163,14 @@ _Files: `cs2_machine_convars.vcfg`, `cs2_user_convars_0_slot0.vcfg`, `cs2_user_k
 
 </details>
 
+</blockquote>
+
 </details>
 
 <details>
 <summary><strong>Rust</strong></summary>
+
+<blockquote>
 
 _Files: `client.cfg`, `keys.cfg`_
 
@@ -197,10 +207,14 @@ _Files: `client.cfg`, `keys.cfg`_
 
 </details>
 
+</blockquote>
+
 </details>
 
 <details>
 <summary><strong>Escape from Tarkov</strong></summary>
+
+<blockquote>
 
 _Files: `Control.ini`, `Game.ini`, `Graphics.ini`, `PostFx.ini`, `Sound.ini`_
 
@@ -226,10 +240,15 @@ _Files: `Control.ini`, `Game.ini`, `Graphics.ini`, `PostFx.ini`, `Sound.ini`_
 
 </details>
 
+</blockquote>
+
 </details>
 
+</blockquote>
 
 </details>
+
+</blockquote>
 
 </details>
 
